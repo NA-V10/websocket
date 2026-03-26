@@ -1,0 +1,61 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1e2a36;
+  background:
+    radial-gradient(circle at top left, rgba(250, 193, 106, 0.28), transparent 30%),
+    radial-gradient(circle at top right, rgba(87, 163, 155, 0.22), transparent 26%),
+    linear-gradient(180deg, #fff7ef 0%, #f3f8f6 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg-panel: rgba(255, 252, 246, 0.82);
+  --bg-soft: rgba(255, 255, 255, 0.72);
+  --border-soft: rgba(30, 42, 54, 0.1);
+  --text-strong: #1e2a36;
+  --text-muted: #667788;
+  --accent: #1d8c7b;
+  --accent-strong: #136f62;
+  --accent-soft: #e3f5f1;
+  --user-bubble: linear-gradient(135deg, #1d8c7b 0%, #3aa596 100%);
+  --assistant-bubble: #ffffff;
+  --warning: #c86a2f;
+  --shadow-lg: 0 28px 60px rgba(31, 42, 52, 0.12);
+  --shadow-sm: 0 14px 30px rgba(31, 42, 52, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at top left, rgba(250, 193, 106, 0.28), transparent 30%),
+    radial-gradient(circle at top right, rgba(87, 163, 155, 0.22), transparent 26%),
+    linear-gradient(180deg, #fff7ef 0%, #f3f8f6 100%);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
